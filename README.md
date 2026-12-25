@@ -372,3 +372,10 @@ uv run --with reportlab python paper/build_pdf.py
 ```
 
 Os números medidos estão em `benchmarks/results.json`.
+
+## Publicação e licenças
+
+- Paper (PDF): [paper/paper.pdf](paper/paper.pdf) · página: https://lfbento.github.io/chaosgraph/
+- Citação: `CITATION.cff`
+- Licenças: código sob **MIT** (`LICENSE`); texto, figura e PDF do paper sob **CC BY 4.0** (`paper/LICENSE`).
+- Repositório: https://github.com/lfbento/chaosgraph

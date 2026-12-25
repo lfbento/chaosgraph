@@ -53,7 +53,7 @@ O `chaosgraph` se posiciona como **camada de orquestração e protocolo** sobre 
 
 ## 3. Métodos implementados
 
-O pacote organiza o pipeline nas seguintes etapas (uma capability por etapa; 17 especificações, 99+ cenários de aceitação).
+O pacote organiza o pipeline nas seguintes etapas (uma capability por etapa; 17 especificações, 167 cenários de aceitação).
 
 **Reconstrução do espaço de fase.** Para uma série escalar, vetores de atraso X(t) = [x(t), x(t+τ), …, x(t+(m−1)τ)] [1], com τ estimado pelo primeiro mínimo da informação mútua [2] e m pelo método dos falsos vizinhos mais próximos [3]. O sistema de referência inclui Lorenz, mapa logístico e mapa de Hénon.
 
@@ -182,7 +182,7 @@ Figura 1 resume os tempos medidos.
 - **Novidade:** os algoritmos são estabelecidos; o valor do trabalho é a integração, a validação e os protocolos de falsificação. Não há artigo revisado por pares nem DOI; este texto é um preprint técnico no repositório.
 - **Validação experimental:** os estudos de T1 e T2 foram calibrados nos mesmos dados que serviram de benchmark; o quase-potencial compatível no Lorenz/logístico não passou por replicação cega nem na validação de Markov. Nenhum sistema real foi analisado; todos os resultados são de mapas e sistemas sintéticos.
 - **Partições e regimes:** a grade de Ulam fina é inadequada para PCCA+ neste regime; os regimes dependem da partição, do número k e do algoritmo. O teste de Chapman-Kolmogorov reprovou todas as redes testadas.
-- **Desempenho e maturidade:** o `chaosgraph` é mais lento que pacotes em C/Rust em visibilidade; não tem CI, licença declarada, releases estáveis nem publicação revisada. Os tempos foram medidos uma única vez, num único ambiente.
+- **Desempenho e maturidade:** o `chaosgraph` é mais lento que pacotes em C/Rust em visibilidade; não tem CI nem revisão por pares. O código está sob licença MIT e o texto sob CC BY 4.0. Os tempos foram medidos uma única vez, num único ambiente.
 - **Cobertura dos pacotes:** a comparação de cobertura baseou-se na documentação pública de dezembro de 2026; não instalamos `visibgraph`, `pynamicalsys` nem os pacotes de quase-potencial para benchmarks diretos.
 
 ## 7. Conclusão
@@ -201,6 +201,8 @@ uv run --with deeptime --with ts2vg --with ts2net --with nolds \
 ```
 
 A reprodução deste paper usa `paper/make_figures.py` e `paper/build_pdf.py`.
+
+Licença: código sob MIT (`LICENSE`); texto, figura e PDF sob Creative Commons CC BY 4.0. Página de apresentação: https://lfbento.github.io/chaosgraph/.
 
 ## Referências
 

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>chaosgraph — teoria dos grafos para séries caóticas</title>
+<meta name="description" content="chaosgraph: pacote Python e CLI que converte séries caóticas em grafos; preprint, comparação com pacotes existentes e dois estudos de falsificação com resultado negativo.">
+<meta property="og:title" content="chaosgraph — teoria dos grafos para séries caóticas">
+<meta property="og:description" content="Preprint técnico: pipeline de grafos para regimes, rotas e taxas de transição em sistemas caóticos, validação contra deeptime/ts2net e dois resultados negativos.">
+<meta property="og:type" content="website">
+<style>
+  :root { color-scheme: light dark; }
+  html { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; }
+  body { max-width: 860px; margin: 0 auto; padding: 2.2rem 1.2rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: .4rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.1rem; border-bottom: 1px solid #8884; padding-bottom: .25rem; }
+  .sub { opacity: .75; margin-top: 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.2rem 0 1.6rem; }
+  .btn { display: inline-block; padding: .55rem 1rem; border: 1px solid #8888; border-radius: 8px; text-decoration: none; color: inherit; font-weight: 600; }
+  .btn.primary { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+  table { border-collapse: collapse; width: 100%; margin: .8rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #8884; padding: .45rem .55rem; text-align: left; vertical-align: top; }
+  th { background: #8881; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; }
+  pre { overflow-x: auto; padding: .9rem; border: 1px solid #8884; border-radius: 8px; }
+  footer { margin-top: 2.6rem; font-size: .9rem; opacity: .8; }
+  img { max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<h1>chaosgraph</h1>
+<p class="sub">Análise de séries caóticas com teoria dos grafos: redes de transição, regimes, caminhos ótimos, TPT, visibilidade, recorrência e targeting. <br>Versão 0.1.0 · 25 de dezembro de 2026 · Luis Bento Alves (lfbento)</p>
+
+<div class="actions">
+  <a class="btn primary" href="paper.pdf">Ler o preprint (PDF, 9 páginas)</a>
+  <a class="btn" href="https://github.com/lfbento/chaosgraph">Código no GitHub</a>
+  <a class="btn" href="https://github.com/lfbento/chaosgraph/releases/tag/v0.1.0">Release v0.1.0</a>
+  <a class="btn" href="https://github.com/lfbento/chaosgraph/blob/main/CITATION.cff">Citar (CITATION.cff)</a>
+</div>
+
+<h2>O que é</h2>
+<p>Um pacote Python e uma CLI que convertem uma série temporal caótica (ou um sistema de referência como Lorenz, logístico e Hénon) em grafos — rede de transição de Ulam, dinâmica simbólica, rede de recorrência, grafos de visibilidade — e respondem a perguntas estatísticas que continuam bem postas além do tempo de Lyapunov:</p>
+<table>
+  <tr><th>Pergunta</th><th>Operação no grafo</th></tr>
+  <tr><td>Quais regiões do espaço de fase formam regimes metaestáveis?</td><td>PCCA+, Infomap, Leiden</td></tr>
+  <tr><td>Qual é a rota mais provável entre A e B?</td><td>Dijkstra/Viterbi com pesos −ln P</td></tr>
+  <tr><td>Quais rotas a troca realmente usa e com que taxa?</td><td>TPT: committor, fluxo reativo, corredores</td></tr>
+  <tr><td>Quais órbitas periódicas instáveis organizam o atrator?</td><td>Ciclos em dinâmica simbólica → candidatos a UPOs</td></tr>
+  <tr><td>Onde pequenas perturbações levam a um alvo?</td><td>Órbita sombra em grafo de recorrência</td></tr>
+</table>
+
+<h2>Resultados principais do preprint</h2>
+<ul>
+  <li><strong>Núcleo numérico validado:</strong> distribuição estacionária, committors e fluxo reativo coincidem com <code>deeptime</code> na precisão de máquina (≤ 10⁻¹⁵); a rede de recorrência coincide exatamente com <code>ts2net</code>.</li>
+  <li><strong>Regimes:</strong> PCCA+ recupera os dois lobos do Lorenz com 95% de acurácia em partição k-means de 60 estados (90% no <code>deeptime</code>); na grade de 754 estados ambos falham.</li>
+  <li><strong>T1 refutada:</strong> a lei simples de ação do caminho único k ∝ exp(−S*) tem inclinação 0,03–0,41 contra 1 em cinco benchmarks. A barreira de quase-potencial fica compatível em 2 de 5 benchmarks conclusivos, com Chapman-Kolmogorov reprovado em todas as redes.</li>
+  <li><strong>T2 refutada:</strong> motifs de visibilidade não antecipam mudanças de regime nos benchmarks testados.</li>
+  <li><strong>Conclusão honesta:</strong> não há física nova nem métodos novos; há uma integração reproduzível, um protocolo de falsificação e resultados negativos documentados.</li>
+</ul>
+
+<h2>Instalação e uso</h2>
+<pre><code>git clone https://github.com/lfbento/chaosgraph.git
+cd chaosgraph
+uv sync
+uv run chaosgraph --help
+
+# exemplo: como o atrator de Lorenz troca de lobo
+uv run chaosgraph analyze --system lorenz --length 100000 --lag 20 \
+  --divisions 20 --regimes 2 --source 239 --target 526 --out saida</code></pre>
+
+<h2>Reprodutibilidade</h2>
+<p>201 testes automatizados, 17 especificações OpenSpec (167 cenários de aceitação), script de comparação em <code>benchmarks/compare_packages.py</code> e resultados em <code>benchmarks/results.json</code>. O paper é gerado de <code>paper/paper.md</code> por <code>paper/build_pdf.py</code>.</p>
+
+<h2>Licenças</h2>
+<p>Código sob licença <strong>MIT</strong> (<a href="https://github.com/lfbento/chaosgraph/blob/main/LICENSE">LICENSE</a>). Texto, figura e PDF do paper sob <strong>Creative Commons CC BY 4.0</strong> (<a href="https://github.com/lfbento/chaosgraph/blob/main/paper/LICENSE">paper/LICENSE</a>).</p>
+
+<footer>
+  <p>Texto completo em português no PDF: <a href="paper.pdf">paper.pdf</a>. Fonte em <a href="https://github.com/lfbento/chaosgraph/blob/main/paper/paper.md">paper/paper.md</a>.</p>
+</footer>
+</body>
+</html>

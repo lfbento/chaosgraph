@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or preprint, please cite it as below."
+title: "chaosgraph: análise de séries caóticas com teoria dos grafos — software, comparação com pacotes existentes e dois resultados negativos"
+abstract: >-
+  chaosgraph is a Python package and command-line interface that turns chaotic
+  time series into transition, visibility and recurrence graphs and answers
+  statistical questions about regimes, transition rates, routes and unstable
+  periodic orbits. This work documents the integration of established methods
+  (Ulam, transition networks, PCCA+, Infomap, Leiden, TPT, visibility and
+  recurrence graphs, Lyapunov exponents, quasipotential), an experimental
+  comparison with deeptime, ts2vg, ts2net and nolds, and two falsification
+  studies with negative results (visibility motifs as precursors; a simple
+  action law for the reactive rate).
+type: software
+authors:
+  - family-names: Alves
+    given-names: Luis Bento
+    alias: lfbento
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/lfbento/chaosgraph"
+url: "https://lfbento.github.io/chaosgraph/"
+keywords:
+  - deterministic chaos
+  - graph theory
+  - transition networks
+  - transition path theory
+  - quasipotential
+  - scientific software
+  - falsification
