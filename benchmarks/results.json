@@ -1,0 +1,240 @@
+{
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "chaosgraph": "0.1.0",
+    "deeptime": "0.5.0",
+    "ts2vg": "1.2.5",
+    "ts2net": "0.9.0",
+    "nolds": "0.6.3"
+  },
+  "lorenz_msm_kmeans": {
+    "parameters": {
+      "length": 100000,
+      "lag": 20,
+      "dt": 0.01,
+      "clusters": 60,
+      "seed": 0
+    },
+    "states": {
+      "chaosgraph": 60,
+      "deeptime": 60
+    },
+    "stationary_max_abs_diff": 9.71445146547012e-17,
+    "timing_s": {
+      "chaosgraph_build": 0.050569522005389445,
+      "deeptime_estimate": 0.004105061001610011
+    },
+    "tpt": {
+      "source_state": 55,
+      "target_state": 33,
+      "committor_max_abs_diff": 4.440892098500626e-16,
+      "flux_chaosgraph": 0.0058448518755880455,
+      "flux_deeptime_total_flux": 0.005844851875588057,
+      "flux_relative_diff": 1.929168237940129e-15,
+      "timing_s": {
+        "chaosgraph": 0.0036981869998271577,
+        "deeptime": 0.0013946139952167869
+      }
+    },
+    "pcca": {
+      "chaosgraph": {
+        "sizes": [
+          31,
+          29
+        ],
+        "lobe_accuracy": 0.95
+      },
+      "deeptime": {
+        "sizes": [
+          26,
+          34
+        ],
+        "lobe_accuracy": 0.9
+      },
+      "agreement_ari": 0.48136520270313404,
+      "timing_s": {
+        "chaosgraph": 0.0014195530020515434,
+        "deeptime_estimate": 0.0031106579990591854,
+        "deeptime_pcca": 0.004536526001174934
+      }
+    },
+    "chapman_kolmogorov": {
+      "chaosgraph": {
+        "verdict": "não markoviana",
+        "errors": [
+          25.957541331816017,
+          31.170731785075056,
+          37.8711954220406,
+          40.02272809291081
+        ],
+        "total_variation_mean": 0.37348126388203606,
+        "timing_s": 0.05086972400022205
+      },
+      "deeptime": {
+        "lagtimes": [
+          0.0,
+          20.0,
+          40.0,
+          60.0,
+          80.0,
+          100.0
+        ],
+        "max_abs_set_probability_diff": 0.015977131849119197,
+        "timing_s": {
+          "models": 0.01714447700214805,
+          "test": 0.020069809994311072
+        }
+      }
+    }
+  },
+  "lorenz_msm_grid": {
+    "parameters": {
+      "length": 100000,
+      "lag": 20,
+      "dt": 0.01,
+      "divisions": 20,
+      "seed": 0
+    },
+    "states": 754,
+    "chaosgraph": {
+      "sizes": [
+        160,
+        594
+      ],
+      "lobe_accuracy": 0.7122015915119363
+    },
+    "deeptime": {
+      "sizes": [
+        374,
+        380
+      ],
+      "lobe_accuracy": 0.5079575596816976
+    }
+  },
+  "visibility": [
+    {
+      "kind": "nvg",
+      "length": 10000,
+      "edges": {
+        "chaosgraph": 27886,
+        "ts2vg": 27885,
+        "ts2net": 27886
+      },
+      "edges_equal": false,
+      "timing_s": {
+        "chaosgraph": 0.03809562399692368,
+        "ts2vg": 0.004585375994793139,
+        "ts2net": 0.070034559998021
+      }
+    },
+    {
+      "kind": "hvg",
+      "length": 10000,
+      "edges": {
+        "chaosgraph": 19981,
+        "ts2vg": 19981,
+        "ts2net": 19981
+      },
+      "edges_equal": true,
+      "timing_s": {
+        "chaosgraph": 0.024695626998436637,
+        "ts2vg": 0.005271104993880726,
+        "ts2net": 0.00026482499379199
+      }
+    },
+    {
+      "kind": "nvg",
+      "length": 100000,
+      "edges": {
+        "chaosgraph": 275980,
+        "ts2vg": 275862,
+        "ts2net": 275980
+      },
+      "edges_equal": false,
+      "timing_s": {
+        "chaosgraph": 0.4368129439972108,
+        "ts2vg": 0.163939895996009,
+        "ts2net": 5.908593718006159
+      }
+    },
+    {
+      "kind": "hvg",
+      "length": 100000,
+      "edges": {
+        "chaosgraph": 199977,
+        "ts2vg": 199977,
+        "ts2net": 199977
+      },
+      "edges_equal": true,
+      "timing_s": {
+        "chaosgraph": 0.1963626880024094,
+        "ts2vg": 0.05082012800266966,
+        "ts2net": 0.002707523002754897
+      }
+    },
+    {
+      "kind": "nvg",
+      "length": 1000000,
+      "edges": {
+        "chaosgraph": 2758021,
+        "ts2vg": 2755310,
+        "ts2net": null
+      },
+      "edges_equal": false,
+      "timing_s": {
+        "chaosgraph": 4.646907148999162,
+        "ts2vg": 0.8986909169980208,
+        "ts2net": null
+      }
+    },
+    {
+      "kind": "hvg",
+      "length": 1000000,
+      "edges": {
+        "chaosgraph": 1999969,
+        "ts2vg": 1999969,
+        "ts2net": 1999969
+      },
+      "edges_equal": true,
+      "timing_s": {
+        "chaosgraph": 1.6397520820028149,
+        "ts2vg": 0.6392973280017031,
+        "ts2net": 0.03055873000266729
+      }
+    }
+  ],
+  "lyapunov": {
+    "system": "logistic r=4, N=10000, transient=1000",
+    "theory": 0.6931471805599453,
+    "chaosgraph": 0.6954482349360394,
+    "nolds": 0.5182175274605965,
+    "nolds_params": {
+      "emb_dim": 2,
+      "lag": 1
+    },
+    "nolds_tuned": 0.6924806719995005,
+    "nolds_tuned_params": {
+      "emb_dim": 3,
+      "lag": 1,
+      "trajectory_len": 10
+    },
+    "timing_s": {
+      "chaosgraph": 0.11420314599672565,
+      "nolds": 3.760140352002054,
+      "nolds_tuned": 3.7791607879989897
+    }
+  },
+  "recurrence": {
+    "system": "henon N=1000, epsilon=0.05",
+    "edges": {
+      "chaosgraph": 10054,
+      "ts2net": 10054
+    },
+    "edges_equal": true,
+    "timing_s": {
+      "chaosgraph": 0.002428586005407851,
+      "ts2net": 0.005718412998248823
+    }
+  }
+}

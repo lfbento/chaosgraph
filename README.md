@@ -353,3 +353,22 @@ Toda entrada pode ser um CSV (`--series`, com `--columns` por nome ou índice) o
 - figuras em PNG: atrator, rede, escalas de tempo e erro de Chapman-Kolmogorov, entre outras conforme o comando.
 
 Em caso de erro (entrada inválida, estimativa que não converge, destino inalcançável) a CLI termina com código 2, escreve a causa em stderr e não grava nada.
+
+## Paper e comparação com pacotes existentes
+
+O paper (preprint técnico) está em [paper/paper.pdf](paper/paper.pdf), com fonte em `paper/paper.md`. Ele descreve o pacote, compara-o experimentalmente com `deeptime`, `ts2vg`, `ts2net` e `nolds` sobre os mesmos dados e registra os dois estudos de falsificação (resultados negativos).
+
+- **Núcleo numérico:** distribuição estacionária, committors e fluxo reativo concordam com `deeptime` no limite da precisão de máquina (≤ 10⁻¹⁵); a rede de recorrência coincide exatamente com `ts2net`.
+- **Regimes:** PCCA+ em partição k-means de 60 estados recupera os lados do Lorenz com 95% de acurácia (contra 90% do `deeptime`); na grade de 754 estados ambos falham (71% e 51%).
+- **Tempos:** `deeptime` é ~12× mais rápido na estimação do MSM e ~2,7× na TPT; `chaosgraph` é ~5× mais rápido no PCCA+ e ~33× mais rápido no Lyapunov; `ts2vg` e `ts2net` são mais rápidos em visibilidade.
+- **Estudos:** motifs de visibilidade não se confirmaram precursores; a lei de ação do caminho único foi refutada em cinco benchmarks e a barreira de quase-potencial ficou compatível em 2 de 5 benchmarks conclusivos, com Chapman-Kolmogorov reprovado em todas as redes.
+
+Para reproduzir os números e a figura do paper:
+
+```sh
+uv run --with deeptime --with ts2vg --with ts2net --with nolds --with scikit-learn python benchmarks/compare_packages.py
+uv run python paper/make_figures.py
+uv run --with reportlab python paper/build_pdf.py
+```
+
+Os números medidos estão em `benchmarks/results.json`.
