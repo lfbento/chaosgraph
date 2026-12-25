@@ -1,0 +1,30 @@
+[project]
+name = "chaosgraph"
+version = "0.1.0"
+description = "Análise de sistemas caóticos por teoria dos grafos: redes de transição, regimes, caminhos ótimos e validação."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "igraph>=1.0",
+    "matplotlib>=3.9",
+    "networkx>=3.3",
+    "numpy>=2.0",
+    "scipy>=1.14",
+]
+
+[project.scripts]
+chaosgraph = "chaosgraph.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "scenario(name): cenário da especificação coberto por este teste.",
+]

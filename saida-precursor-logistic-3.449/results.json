@@ -1,0 +1,182 @@
+{
+  "indicators": {
+    "autocorrelation_lag1": [
+      -1.0,
+      -1.0,
+      -0.9999999999999999,
+      -0.9999999999999994,
+      -0.9999999999999999,
+      -1.0,
+      -1.0,
+      -0.9999999999999982,
+      -1.0,
+      -0.9999999999999976,
+      -0.999499604407479,
+      -0.9946390925426237,
+      -0.9898431539976762
+    ],
+    "irreversibility": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "motif_entropy": [
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "motif_excess": [
+      0.6102574915004085,
+      0.6102574915004085,
+      0.6102574915004085,
+      0.6102574915004085,
+      0.6102574915004085,
+      0.6102574915004085,
+      0.6102574915004085,
+      0.6102574915004085,
+      0.6102574915004085,
+      0.5594971404475133,
+      0.5016208523311283,
+      0.6102574915004085,
+      0.6102574915004085
+    ],
+    "spectral_gap": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "variance": [
+      0.03806228373702418,
+      0.038468629315531015,
+      0.03887350469982198,
+      0.039276917569331764,
+      0.03967887555145174,
+      0.04007938622196173,
+      0.04047845710545772,
+      0.04087609567577533,
+      0.04127230935640886,
+      0.0416671055209272,
+      0.042039462660705296,
+      0.04222604787629167,
+      0.04241193313563883
+    ]
+  },
+  "summary": {
+    "classical": "precursor",
+    "visibility": "indisponível"
+  },
+  "sweep": {
+    "dt": 0.01,
+    "from": 3.4,
+    "grid": [
+      3.4,
+      3.405,
+      3.41,
+      3.415,
+      3.42,
+      3.425,
+      3.4299999999999997,
+      3.435,
+      3.44,
+      3.445,
+      3.45,
+      3.455,
+      3.46
+    ],
+    "indicator_settings": {
+      "delay": 1,
+      "dim": 2,
+      "divisions": 10,
+      "lag": 1,
+      "surrogate_seed": 0,
+      "surrogates": 19
+    },
+    "initial": null,
+    "length": 2000,
+    "parameter": "r",
+    "seed": 0,
+    "steps": 13,
+    "system": "logistic",
+    "to": 3.46,
+    "transient": 2000.0
+  },
+  "transition": {
+    "grid_value": 3.45,
+    "index": 10,
+    "value": 3.44949
+  },
+  "verdicts": {
+    "autocorrelation_lag1": {
+      "baseline_median": -0.9999999999999999,
+      "baseline_scale": 2.1642230995786356e-16,
+      "lead_steps": 1,
+      "threshold": 6.492669298735907e-16,
+      "verdict": "simultâneo"
+    },
+    "irreversibility": {
+      "baseline_median": 0.0,
+      "baseline_scale": null,
+      "lead_steps": null,
+      "threshold": null,
+      "verdict": "indisponível"
+    },
+    "motif_entropy": {
+      "baseline_median": 0.0,
+      "baseline_scale": null,
+      "lead_steps": null,
+      "threshold": null,
+      "verdict": "indisponível"
+    },
+    "motif_excess": {
+      "baseline_median": 0.6102574915004085,
+      "baseline_scale": null,
+      "lead_steps": null,
+      "threshold": null,
+      "verdict": "indisponível"
+    },
+    "spectral_gap": {
+      "baseline_median": null,
+      "baseline_scale": null,
+      "lead_steps": null,
+      "threshold": null,
+      "verdict": "indisponível"
+    },
+    "variance": {
+      "baseline_median": 0.03887350469982198,
+      "baseline_scale": 0.0006002682447497862,
+      "lead_steps": 3,
+      "threshold": 0.0018008047342493588,
+      "verdict": "precursor"
+    }
+  }
+}

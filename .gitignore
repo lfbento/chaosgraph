@@ -1,0 +1,10 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# unrelated files kept in the working directory
+samo-2025-tga-ipip-neo-preprint.pdf
+image001.png

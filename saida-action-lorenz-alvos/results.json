@@ -1,0 +1,840 @@
+{
+  "markov_validation": {
+    "errors": [
+      8.144171993888293,
+      13.284426694778944,
+      19.73581326633868,
+      22.41773664286855
+    ],
+    "first_failed_lag": 2,
+    "lags": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "tolerance": 1.5,
+    "total_variation": 0.4544339706905106,
+    "verdict": "não markoviana"
+  },
+  "pairs": [
+    {
+      "action": 16.994699232446788,
+      "dirichlet_energy": 9.009166501941284e-06,
+      "divisions": 20,
+      "gap": 14.586080308615271,
+      "network_states": 754,
+      "normalized_rate": 0.0899394220301539,
+      "quasipotential_barrier": 2.3058440594618492,
+      "rate": 9.009166501939656e-06,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 15,
+      "targets": [
+        2
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.782156290141279,
+      "dirichlet_energy": 3.631716155721138e-05,
+      "divisions": 20,
+      "gap": 14.76758520679864,
+      "network_states": 754,
+      "normalized_rate": 0.36255790361157747,
+      "quasipotential_barrier": 0.5141453927321233,
+      "rate": 3.631716155720666e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        11
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.782156290141279,
+      "dirichlet_energy": 2.7866164066765325e-05,
+      "divisions": 20,
+      "gap": 14.502708002455567,
+      "network_states": 754,
+      "normalized_rate": 0.27819073937886596,
+      "quasipotential_barrier": 0.9197595404423389,
+      "rate": 2.7866164066760747e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        16
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.595908174510225,
+      "dirichlet_energy": 8.97134650376093e-06,
+      "divisions": 20,
+      "gap": 13.183082468153241,
+      "network_states": 754,
+      "normalized_rate": 0.08956186115625851,
+      "quasipotential_barrier": 2.3104767557029007,
+      "rate": 8.971346503759092e-06,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 10,
+      "targets": [
+        24
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.70195718703675,
+      "dirichlet_energy": 5.975113177146975e-05,
+      "divisions": 20,
+      "gap": 12.185283836387002,
+      "network_states": 754,
+      "normalized_rate": 0.5965016026750235,
+      "quasipotential_barrier": 0.0,
+      "rate": 5.9751131771465136e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 9,
+      "targets": [
+        29
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.376893070342168,
+      "dirichlet_energy": 3.629845499332431e-05,
+      "divisions": 20,
+      "gap": 14.361806765475954,
+      "network_states": 754,
+      "normalized_rate": 0.3623711540889118,
+      "quasipotential_barrier": 0.514982388197673,
+      "rate": 3.6298454993323146e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 15,
+      "targets": [
+        54
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.129859611814837,
+      "dirichlet_energy": 8.29661183165766e-05,
+      "divisions": 20,
+      "gap": 11.941430440152692,
+      "network_states": 754,
+      "normalized_rate": 0.8282591655811571,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.296611831657646e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        60
+      ],
+      "valid": true
+    },
+    {
+      "action": 9.611894022722739,
+      "dirichlet_energy": 8.743786089834386e-05,
+      "divisions": 20,
+      "gap": 9.475960919576812,
+      "network_states": 754,
+      "normalized_rate": 0.8729010248680458,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.743786089834333e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 9,
+      "targets": [
+        66
+      ],
+      "valid": true
+    },
+    {
+      "action": 11.916179066092843,
+      "dirichlet_energy": 8.102371404832618e-05,
+      "divisions": 20,
+      "gap": 11.704059460882561,
+      "network_states": 754,
+      "normalized_rate": 0.8088679469597901,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.102371404832536e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 10,
+      "targets": [
+        126
+      ],
+      "valid": true
+    },
+    {
+      "action": 13.829286618324621,
+      "dirichlet_energy": 6.0936965368250725e-05,
+      "divisions": 20,
+      "gap": 13.332265110536273,
+      "network_states": 754,
+      "normalized_rate": 0.6083398996246662,
+      "quasipotential_barrier": 0.0,
+      "rate": 6.093696536824963e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 10,
+      "targets": [
+        130
+      ],
+      "valid": true
+    },
+    {
+      "action": 7.0680126344096585,
+      "dirichlet_energy": 8.57458115614237e-05,
+      "divisions": 20,
+      "gap": 6.912538391434201,
+      "network_states": 754,
+      "normalized_rate": 0.8560091248930215,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.574581156142318e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 8,
+      "targets": [
+        193
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.254514743889644,
+      "dirichlet_energy": 9.097057662793554e-06,
+      "divisions": 20,
+      "gap": 2.855604288305884,
+      "network_states": 754,
+      "normalized_rate": 0.0908168483943932,
+      "quasipotential_barrier": 2.3025365881184996,
+      "rate": 9.097057662792048e-06,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 3,
+      "targets": [
+        203
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.040420833720956,
+      "dirichlet_energy": 5.013905432096276e-05,
+      "divisions": 20,
+      "gap": 14.348359582438746,
+      "network_states": 754,
+      "normalized_rate": 0.5005432595562099,
+      "quasipotential_barrier": 0.0,
+      "rate": 5.0139054320958446e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        221
+      ],
+      "valid": true
+    },
+    {
+      "action": 8.111291940016656,
+      "dirichlet_energy": 9.02518959514467e-05,
+      "divisions": 20,
+      "gap": 8.00703506171743,
+      "network_states": 754,
+      "normalized_rate": 0.9009938219313708,
+      "quasipotential_barrier": 0.0,
+      "rate": 9.025189595144655e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 8,
+      "targets": [
+        225
+      ],
+      "valid": true
+    },
+    {
+      "action": 9.87300749330103,
+      "dirichlet_energy": 8.560228493021524e-05,
+      "divisions": 20,
+      "gap": 9.715857986138637,
+      "network_states": 754,
+      "normalized_rate": 0.8545762839910296,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.56022849302146e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 10,
+      "targets": [
+        291
+      ],
+      "valid": true
+    },
+    {
+      "action": 4.734839734945466,
+      "dirichlet_energy": 9.078083900746974e-05,
+      "divisions": 20,
+      "gap": 4.636426491073356,
+      "network_states": 754,
+      "normalized_rate": 0.9062743140540689,
+      "quasipotential_barrier": 0.0,
+      "rate": 9.07808390074695e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 7,
+      "targets": [
+        319
+      ],
+      "valid": true
+    },
+    {
+      "action": 6.327475872942637,
+      "dirichlet_energy": 9.146258591749416e-05,
+      "divisions": 20,
+      "gap": 6.236544381462521,
+      "network_states": 754,
+      "normalized_rate": 0.9130802625339032,
+      "quasipotential_barrier": 0.0,
+      "rate": 9.146258591749405e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 7,
+      "targets": [
+        362
+      ],
+      "valid": true
+    },
+    {
+      "action": 13.162533041747647,
+      "dirichlet_energy": 4.2906563691505974e-05,
+      "divisions": 20,
+      "gap": 12.31469637271647,
+      "network_states": 754,
+      "normalized_rate": 0.42834057278028786,
+      "quasipotential_barrier": 0.22276736151965615,
+      "rate": 4.290656369150354e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 12,
+      "targets": [
+        366
+      ],
+      "valid": true
+    },
+    {
+      "action": 14.823304251239431,
+      "dirichlet_energy": 3.256347012999596e-05,
+      "divisions": 20,
+      "gap": 13.69963388010501,
+      "network_states": 754,
+      "normalized_rate": 0.3250844217561105,
+      "quasipotential_barrier": 0.6881276770631697,
+      "rate": 3.2563470129991035e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        398
+      ],
+      "valid": true
+    },
+    {
+      "action": 10.174268407228048,
+      "dirichlet_energy": 9.149083036599964e-05,
+      "divisions": 20,
+      "gap": 10.08364567684465,
+      "network_states": 754,
+      "normalized_rate": 0.9133622297251645,
+      "quasipotential_barrier": 0.0,
+      "rate": 9.149083036599968e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 11,
+      "targets": [
+        406
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.936210223928711,
+      "dirichlet_energy": 7.659586964111888e-05,
+      "divisions": 20,
+      "gap": 12.667891895023423,
+      "network_states": 754,
+      "normalized_rate": 0.7646643275974596,
+      "quasipotential_barrier": 0.0,
+      "rate": 7.659586964111889e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        410
+      ],
+      "valid": true
+    },
+    {
+      "action": 11.72017523127401,
+      "dirichlet_energy": 8.172799171657633e-05,
+      "divisions": 20,
+      "gap": 11.5167103072667,
+      "network_states": 754,
+      "normalized_rate": 0.8158988222818947,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.172799171657613e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 12,
+      "targets": [
+        411
+      ],
+      "valid": true
+    },
+    {
+      "action": 14.696764762021907,
+      "dirichlet_energy": 6.874128896470206e-05,
+      "divisions": 20,
+      "gap": 14.320253301508892,
+      "network_states": 754,
+      "normalized_rate": 0.6862512528502863,
+      "quasipotential_barrier": 0.0,
+      "rate": 6.874128896470007e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        442
+      ],
+      "valid": true
+    },
+    {
+      "action": 10.848339435418222,
+      "dirichlet_energy": 8.946303772476348e-05,
+      "divisions": 20,
+      "gap": 10.735303506017386,
+      "network_states": 754,
+      "normalized_rate": 0.8931185703244293,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.946303772476352e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 9,
+      "targets": [
+        456
+      ],
+      "valid": true
+    },
+    {
+      "action": 13.369754288946183,
+      "dirichlet_energy": 8.185756503656749e-05,
+      "divisions": 20,
+      "gap": 13.167873531043277,
+      "network_states": 754,
+      "normalized_rate": 0.8171923658642045,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.185756503656742e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 11,
+      "targets": [
+        462
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.558557370958878,
+      "dirichlet_energy": 9.058479538221076e-05,
+      "divisions": 20,
+      "gap": 12.457982265472005,
+      "network_states": 754,
+      "normalized_rate": 0.9043171906792601,
+      "quasipotential_barrier": 0.0,
+      "rate": 9.05847953822105e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        471
+      ],
+      "valid": true
+    },
+    {
+      "action": 11.784713752411582,
+      "dirichlet_energy": 8.464419870702518e-05,
+      "divisions": 20,
+      "gap": 11.616308842879375,
+      "network_states": 754,
+      "normalized_rate": 0.845011612148167,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.464419870702459e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 12,
+      "targets": [
+        494
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.114039562121064,
+      "dirichlet_energy": 8.136210427849756e-05,
+      "divisions": 20,
+      "gap": 14.906087694259734,
+      "network_states": 754,
+      "normalized_rate": 0.8122461309144946,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.136210427849506e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 12,
+      "targets": [
+        532
+      ],
+      "valid": true
+    },
+    {
+      "action": 14.072360431915886,
+      "dirichlet_energy": 5.90214133149856e-05,
+      "divisions": 20,
+      "gap": 13.543399264453997,
+      "network_states": 754,
+      "normalized_rate": 0.5892167493862669,
+      "quasipotential_barrier": 0.0,
+      "rate": 5.902141331498443e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        543
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.273596507312016,
+      "dirichlet_energy": 8.708936531232814e-05,
+      "divisions": 20,
+      "gap": 15.133669803204702,
+      "network_states": 754,
+      "normalized_rate": 0.8694219581220116,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.708936531232685e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 16,
+      "targets": [
+        568
+      ],
+      "valid": true
+    },
+    {
+      "action": 13.480532531042556,
+      "dirichlet_energy": 6.734674054317416e-05,
+      "divisions": 20,
+      "gap": 13.083525553868443,
+      "network_states": 754,
+      "normalized_rate": 0.672329334657463,
+      "quasipotential_barrier": 0.0,
+      "rate": 6.734674054316945e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 10,
+      "targets": [
+        588
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.116952607024679,
+      "dirichlet_energy": 8.617195323566297e-05,
+      "divisions": 20,
+      "gap": 14.966435880190895,
+      "network_states": 754,
+      "normalized_rate": 0.8602633404051618,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.617195323566206e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        600
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.981786397210756,
+      "dirichlet_energy": 8.906831663769914e-05,
+      "divisions": 20,
+      "gap": 12.864328592093594,
+      "network_states": 754,
+      "normalized_rate": 0.8891780297176944,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.906831663769865e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 12,
+      "targets": [
+        608
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.504206528413505,
+      "dirichlet_energy": 8.283086286232337e-05,
+      "divisions": 20,
+      "gap": 12.314145777173788,
+      "network_states": 754,
+      "normalized_rate": 0.8269088966767841,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.283086286232405e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        630
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.026170727470504,
+      "dirichlet_energy": 7.998462496079608e-05,
+      "divisions": 20,
+      "gap": 11.801143672620006,
+      "network_states": 754,
+      "normalized_rate": 0.7984946153146989,
+      "quasipotential_barrier": 0.0,
+      "rate": 7.998462496079337e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        634
+      ],
+      "valid": true
+    },
+    {
+      "action": 13.518217633838509,
+      "dirichlet_energy": 8.873318741263438e-05,
+      "divisions": 20,
+      "gap": 13.396990123580526,
+      "network_states": 754,
+      "normalized_rate": 0.8858324007073731,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.873318741263426e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        645
+      ],
+      "valid": true
+    },
+    {
+      "action": 16.893739318325096,
+      "dirichlet_energy": 9.050675399861235e-06,
+      "divisions": 20,
+      "gap": 14.489717220007206,
+      "network_states": 754,
+      "normalized_rate": 0.09035380956392196,
+      "quasipotential_barrier": 2.302943934331367,
+      "rate": 9.05067539985978e-06,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 16,
+      "targets": [
+        662
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.244653205476833,
+      "dirichlet_energy": 8.707686886649952e-05,
+      "divisions": 20,
+      "gap": 12.104583001156541,
+      "network_states": 754,
+      "normalized_rate": 0.8692972048371298,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.707686886649926e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        686
+      ],
+      "valid": true
+    },
+    {
+      "action": 15.881933580885153,
+      "dirichlet_energy": 1.6520262819682187e-05,
+      "divisions": 20,
+      "gap": 14.079659774969215,
+      "network_states": 754,
+      "normalized_rate": 0.16492345762156405,
+      "quasipotential_barrier": 1.6095780560318307,
+      "rate": 1.6520262819679995e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 14,
+      "targets": [
+        707
+      ],
+      "valid": true
+    },
+    {
+      "action": 12.434690247703667,
+      "dirichlet_energy": 8.425671044109632e-05,
+      "divisions": 20,
+      "gap": 12.261696979852953,
+      "network_states": 754,
+      "normalized_rate": 0.8411432775276767,
+      "quasipotential_barrier": 0.0,
+      "rate": 8.425671044109455e-05,
+      "reason": null,
+      "sources": [
+        239
+      ],
+      "steps": 13,
+      "targets": [
+        726
+      ],
+      "valid": true
+    }
+  ],
+  "quasipotential_regression": {
+    "intercept": -0.25785570121324797,
+    "n": 40,
+    "r2": 0.947485151150642,
+    "reason": "inclinação dentro de 2 erros-padrão de 1 e resíduo RMS <= 0,5",
+    "residual_rms": 0.16415688519043858,
+    "slope": 0.9608763252548979,
+    "slope_standard_error": 0.03669699886150766,
+    "verdict": "compatível"
+  },
+  "regression": {
+    "intercept": 0.4920784998301435,
+    "n": 40,
+    "r2": 0.12902219937280512,
+    "reason": "inclinação fora de 2 erros-padrão de 1; resíduo RMS acima de 0,5",
+    "residual_rms": 0.6685310547292813,
+    "slope": 0.08566361892804832,
+    "slope_standard_error": 0.03610571434106958,
+    "verdict": "refutada"
+  },
+  "study": {
+    "ck_multiples": 5,
+    "ck_tolerance": 1.5,
+    "delay": 1,
+    "dim": 2,
+    "divisions": 20,
+    "dt": 0.01,
+    "family": "targets",
+    "lag": 20,
+    "length": 100000,
+    "order": 1,
+    "seed": 0,
+    "settings": {
+      "anchor_a": null,
+      "anchor_b": null,
+      "neighborhood": 5,
+      "resolutions": [
+        8,
+        10,
+        12,
+        15,
+        20,
+        25
+      ],
+      "sizes": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        20
+      ],
+      "source_state": 239,
+      "targets": 40
+    },
+    "system": "lorenz",
+    "transient": 100.0
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "markov_validation": {
+    "errors": [
+      3.014068983434013,
+      2.0678122916268316,
+      1.4421665144579365,
+      1.1301906732717257
+    ],
+    "first_failed_lag": 2,
+    "lags": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "tolerance": 1.5,
+    "total_variation": 0.13232213401701992,
+    "verdict": "não markoviana"
+  },
+  "pairs": [
+    {
+      "action": 4.699463196591583,
+      "dirichlet_energy": 0.019205454934426654,
+      "divisions": 15,
+      "gap": 3.874020816225398,
+      "network_states": 71,
+      "normalized_rate": 0.4380411687835642,
+      "quasipotential_barrier": 0.2660273227794976,
+      "rate": 0.01920545493442663,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        1
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.99334643176145,
+      "dirichlet_energy": 0.003131280050881013,
+      "divisions": 15,
+      "gap": 3.3541515844381453,
+      "network_states": 71,
+      "normalized_rate": 0.07141874941050573,
+      "quasipotential_barrier": 2.562819883537618,
+      "rate": 0.0031312800508810105,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        3
+      ],
+      "valid": true
+    },
+    {
+      "action": 4.622235158833444,
+      "dirichlet_energy": 0.007511033733275542,
+      "divisions": 15,
+      "gap": 2.857971532494197,
+      "network_states": 71,
+      "normalized_rate": 0.17131289034966135,
+      "quasipotential_barrier": 1.5811160108130706,
+      "rate": 0.0075110337332755335,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        5
+      ],
+      "valid": true
+    },
+    {
+      "action": 6.047244032134026,
+      "dirichlet_energy": 0.003974831215481092,
+      "divisions": 15,
+      "gap": 3.646589587608575,
+      "network_states": 71,
+      "normalized_rate": 0.09065860284442734,
+      "quasipotential_barrier": 2.3035847195553942,
+      "rate": 0.0039748312154810886,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        11
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.4996632513747,
+      "dirichlet_energy": 0.016251921853929586,
+      "divisions": 15,
+      "gap": 4.507237690875433,
+      "network_states": 71,
+      "normalized_rate": 0.3706765014513305,
+      "quasipotential_barrier": 0.5401617474441158,
+      "rate": 0.016251921853929565,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 3,
+      "targets": [
+        15
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.386224861720801,
+      "dirichlet_energy": 0.0017108492484387196,
+      "divisions": 15,
+      "gap": 2.1425780152501024,
+      "network_states": 71,
+      "normalized_rate": 0.0390213304999719,
+      "quasipotential_barrier": 3.2151942155169393,
+      "rate": 0.0017108492484387162,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        17
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.722697098342014,
+      "dirichlet_energy": 0.001270483470652339,
+      "divisions": 15,
+      "gap": 2.181457881707136,
+      "network_states": 71,
+      "normalized_rate": 0.028977395552716383,
+      "quasipotential_barrier": 3.5182618132384555,
+      "rate": 0.0012704834706523378,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        28
+      ],
+      "valid": true
+    },
+    {
+      "action": 4.954837629752572,
+      "dirichlet_energy": 0.010480408514182152,
+      "divisions": 15,
+      "gap": 3.523708558030606,
+      "network_states": 71,
+      "normalized_rate": 0.23903887778530353,
+      "quasipotential_barrier": 1.1647490546176074,
+      "rate": 0.01048040851418214,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        32
+      ],
+      "valid": true
+    },
+    {
+      "action": 6.2823128862774364,
+      "dirichlet_energy": 0.0012649874934054603,
+      "divisions": 15,
+      "gap": 2.736738391556006,
+      "network_states": 71,
+      "normalized_rate": 0.02885204240148664,
+      "quasipotential_barrier": 3.518463655317015,
+      "rate": 0.001264987493405458,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        34
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.181073544090667,
+      "dirichlet_energy": 0.007757326096025177,
+      "divisions": 15,
+      "gap": 3.4490745134355727,
+      "network_states": 71,
+      "normalized_rate": 0.1769303669889636,
+      "quasipotential_barrier": 1.5376116696249924,
+      "rate": 0.007757326096025164,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        37
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.383142229830559,
+      "dirichlet_energy": 0.005952568189033109,
+      "divisions": 15,
+      "gap": 3.386328254456237,
+      "network_states": 71,
+      "normalized_rate": 0.13576715238928905,
+      "quasipotential_barrier": 1.9212865050748378,
+      "rate": 0.005952568189033101,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        39
+      ],
+      "valid": true
+    },
+    {
+      "action": 8.53584228021256,
+      "dirichlet_energy": 0.0016092972077379004,
+      "divisions": 15,
+      "gap": 5.231003116758659,
+      "network_states": 71,
+      "normalized_rate": 0.03670511488556317,
+      "quasipotential_barrier": 3.261621250007654,
+      "rate": 0.001609297207737899,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 3,
+      "targets": [
+        40
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.029549917782068,
+      "dirichlet_energy": 0.0062370251159937435,
+      "divisions": 15,
+      "gap": 3.0794165120369286,
+      "network_states": 71,
+      "normalized_rate": 0.14225509267395567,
+      "quasipotential_barrier": 1.804159246714074,
+      "rate": 0.006237025115993732,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        43
+      ],
+      "valid": true
+    },
+    {
+      "action": 5.289061113267153,
+      "dirichlet_energy": 0.013116180924066549,
+      "divisions": 15,
+      "gap": 4.082271036088006,
+      "network_states": 71,
+      "normalized_rate": 0.29915600758073474,
+      "quasipotential_barrier": 0.8419538712029557,
+      "rate": 0.013116180924066531,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        44
+      ],
+      "valid": true
+    },
+    {
+      "action": 4.577564794039011,
+      "dirichlet_energy": 0.008741554752272934,
+      "divisions": 15,
+      "gap": 2.9650161269460735,
+      "network_states": 71,
+      "normalized_rate": 0.19937881574506264,
+      "quasipotential_barrier": 1.406802430090138,
+      "rate": 0.008741554752272923,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        49
+      ],
+      "valid": true
+    },
+    {
+      "action": 7.548455626654675,
+      "dirichlet_energy": 0.004208987693962521,
+      "divisions": 15,
+      "gap": 5.205041062479037,
+      "network_states": 71,
+      "normalized_rate": 0.09599928224319475,
+      "quasipotential_barrier": 2.267487618078738,
+      "rate": 0.004208987693962517,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 3,
+      "targets": [
+        57
+      ],
+      "valid": true
+    },
+    {
+      "action": 2.0400804677992554,
+      "dirichlet_energy": 0.028637318845185337,
+      "divisions": 15,
+      "gap": 1.614154459552698,
+      "network_states": 71,
+      "normalized_rate": 0.6531646691319092,
+      "quasipotential_barrier": 0.0,
+      "rate": 0.028637318845185313,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 1,
+      "targets": [
+        64
+      ],
+      "valid": true
+    },
+    {
+      "action": 4.268162963698245,
+      "dirichlet_energy": 0.01562789922597168,
+      "divisions": 15,
+      "gap": 3.2365839623544987,
+      "network_states": 71,
+      "normalized_rate": 0.35644369091748124,
+      "quasipotential_barrier": 0.6067945986888863,
+      "rate": 0.015627899225971652,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 2,
+      "targets": [
+        66
+      ],
+      "valid": true
+    },
+    {
+      "action": 1.3158427001692794,
+      "dirichlet_energy": 0.022337035583613402,
+      "divisions": 15,
+      "gap": 0.64145205933797,
+      "network_states": 71,
+      "normalized_rate": 0.5094667742895715,
+      "quasipotential_barrier": 0.2718185332320404,
+      "rate": 0.022337035583613385,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 1,
+      "targets": [
+        69
+      ],
+      "valid": true
+    },
+    {
+      "action": 3.402110206919515,
+      "dirichlet_energy": 0.00634706955958293,
+      "divisions": 15,
+      "gap": 1.4694666964104717,
+      "network_states": 71,
+      "normalized_rate": 0.1447650044074986,
+      "quasipotential_barrier": 1.8344546827464288,
+      "rate": 0.0063470695595829255,
+      "reason": null,
+      "sources": [
+        0
+      ],
+      "steps": 1,
+      "targets": [
+        70
+      ],
+      "valid": true
+    }
+  ],
+  "quasipotential_regression": {
+    "intercept": -0.45243909127920223,
+    "n": 20,
+    "r2": 0.9954748787550123,
+    "reason": "inclinação fora de 2 erros-padrão de 1",
+    "residual_rms": 0.06275641487514413,
+    "slope": 0.8582834693356108,
+    "slope_standard_error": 0.013639374468141006,
+    "verdict": "refutada"
+  },
+  "regression": {
+    "intercept": 0.16906180820878935,
+    "n": 20,
+    "r2": 0.48455678577311423,
+    "reason": "inclinação fora de 2 erros-padrão de 1; resíduo RMS acima de 0,5",
+    "residual_rms": 0.6697819332126951,
+    "slope": 0.412422225154744,
+    "slope_standard_error": 0.10025911849838313,
+    "verdict": "refutada"
+  },
+  "study": {
+    "ck_multiples": 5,
+    "ck_tolerance": 1.5,
+    "delay": 1,
+    "dim": 2,
+    "divisions": 15,
+    "dt": 0.01,
+    "family": "targets",
+    "lag": 5,
+    "length": 50000,
+    "order": 1,
+    "seed": 0,
+    "settings": {
+      "anchor_a": null,
+      "anchor_b": null,
+      "neighborhood": 5,
+      "resolutions": [
+        8,
+        10,
+        12,
+        15,
+        20,
+        25
+      ],
+      "sizes": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        20
+      ],
+      "source_state": 0,
+      "targets": 20
+    },
+    "system": "henon",
+    "transient": 1000.0
+  }
+}
